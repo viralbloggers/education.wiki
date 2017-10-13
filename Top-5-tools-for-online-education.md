@@ -59,7 +59,7 @@ Duolingo is a language learning application and a website that shows extensive g
 
 According to the Research, 5 million students under 18 year have taken at least one class online. More than 300,000 students are enrolled online.
 
-The access to full-time online education has proved to be beneficial for countless students and families. Kids with the special needs can work at their own pace with no fears of being interrupted.  It is also safe and secure for kids dealing with heavy issues or having physical disabilities. People can easily pursue their dreams with the help of online education. 
+The access to full-time online education has proved to be beneficial for countless students and families. Kids with the special needs can work at their own pace with no fears of being interrupted.  It is also safe and secure for kids dealing with heavy issues or having physical disabilities. People can easily pursue their dreams with the help of online education. Also, don't forget to check out [Your Pet Land Scholarship](https://yourpetland.com/scholarship/).
 
 Success of an online studying process depends on how connected a student feels with his instructor. 
 <a href="http://tinypic.com?ref=hsoumu" target="_blank"><img src="http://i66.tinypic.com/hsoumu.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
